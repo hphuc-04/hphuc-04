@@ -8,20 +8,35 @@ I'm **Pham Hoai Phuc**. I build AI tools for developers and full-stack software 
 
 ## Selected projects
 
-### [Cube](https://github.com/cube-harness/cube) · Terminal coding agent
+### [Cube](https://github.com/cube-harness/cube) · AI coding agent for the terminal
 
-I implemented task delegation for Cube's terminal interface. Each agent can work in a separate Git worktree so developers can review its changes without disturbing their own edits.
+Cube helps developers explore an unfamiliar codebase, make changes, run tests, and review diffs in one terminal session. Developers choose the model and decide which actions need approval.
 
-[Subagent implementation](https://github.com/cube-harness/cube/blob/main/cube-runtime/src/services/subagent.service.ts) · [Worktree tests](https://github.com/cube-harness/cube/blob/main/cube-runtime/tests/services/subagent-worktree.test.ts)
+- **Coding workflow** · Inspect files, apply targeted edits, run background commands, and follow live logs. Delegate tasks to subagents in separate Git worktrees to keep changes isolated.
+- **Models and tools** · Switch between hosted models and local models through Ollama or LM Studio. Extend the agent with project instructions, reusable skills, and MCP tools.
+- **Session memory** · Resume or branch conversations, compact long histories, and retrieve project knowledge across sessions.
 
-### [Tessar](https://github.com/tessar-ai/tessar) · TypeScript framework for AI agents
+**Built with** TypeScript, Node.js, Mastra, and SQLite.<br>
+[Watch the demo](https://github.com/cube-harness/cube/blob/main/docs/assets/cube.gif) · [Documentation](https://github.com/cube-harness/cube/blob/main/docs/index.md) · [Runtime](https://github.com/cube-harness/cube/tree/main/cube-runtime/src)
 
-I implemented checkpoint recovery so an agent can pause for approval, survive a process restart, and continue from its saved state.
+### [Tessar](https://github.com/tessar-ai/tessar) · Framework and SDK for AI agents
 
-[Recovery logic](https://github.com/tessar-ai/tessar/blob/main/packages/core/src/engine/recovery.ts) · [Recovery tests](https://github.com/tessar-ai/tessar/blob/main/packages/core/test/engine/recovery.test.ts)
+Tessar gives developers a TypeScript runtime for building command-line agents and embedding them in applications. A small core manages execution and conversation state. Plugins add model providers, storage, tools, and tracing.
 
-### [SupplyCoreERP](https://github.com/hphuc-04/SupplyCoreERP) · Procurement and inventory management
+- **Agent runtime** · Stream responses, call tools with typed inputs, and manage concurrent conversations with separate histories. Checkpoints let agents pause for approval and resume after a restart.
+- **Workflows and retrieval** · Run multi-step workflows with parallel branches and persistent state. Build retrieval-augmented generation (RAG) pipelines with document chunking, embeddings, and vector search.
+- **Application integration** · Expose agents through an HTTP server, stream events to clients, and trace model calls, tool execution, and retries with OpenTelemetry.
 
-I built the purchase order workflow from the Angular interface to the ASP.NET Core service and PostgreSQL database. I also connected AI tools to inventory data through a TypeScript MCP server.
+**Built with** TypeScript, Node.js, and Zod. Supports libSQL, PostgreSQL, and MongoDB.<br>
+[Developer guide](https://github.com/tessar-ai/tessar/blob/main/examples/guide/README.md) · [SDK packages](https://github.com/tessar-ai/tessar/tree/main/packages) · [Plugins](https://github.com/tessar-ai/tessar/tree/main/plugins)
 
-[Angular interface](https://github.com/hphuc-04/SupplyCoreERP/blob/main/angular/src/app/procurement/purchase-orders/purchase-orders.component.ts) · [.NET service](https://github.com/hphuc-04/SupplyCoreERP/blob/main/src/SupplyCoreERP.Application/PurchaseOrders/PurchaseOrderAppService.cs)
+### [SupplyCoreERP](https://github.com/hphuc-04/SupplyCoreERP) · Pharmaceutical supply chain management
+
+SupplyCoreERP connects purchasing, warehouse, and sales teams in one application. Teams can follow medicines from supplier orders to warehouse batches, customer sales, and recalls.
+
+- **Procurement** · Manage suppliers, purchase requisitions, orders, and returns alongside a medicine catalog with active ingredients, dosage forms, and manufacturers.
+- **Inventory and sales** · Track stock balances and movements across warehouses, manage product batches, and process sales orders and recalls.
+- **Purchase planning** · A TypeScript MCP server lets an AI assistant prepare monthly purchase plans using sales history, available stock, incoming orders, and supplier lead times.
+
+**Built with** C#, ASP.NET Core, ABP Framework, Angular, PostgreSQL, and Docker.<br>
+[Backend architecture](https://github.com/hphuc-04/SupplyCoreERP/blob/main/src/README.md) · [Frontend guide](https://github.com/hphuc-04/SupplyCoreERP/blob/main/angular/README.md) · [MCP tools](https://github.com/hphuc-04/SupplyCoreERP/tree/main/mcp-server/src/tools)
