@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <title>Hoai Phuc · @hphuc-04</title>
+  <defs>
+    <radialGradient id="sky" cx="78%" cy="50%" r="73%">
+      <stop stop-color="#133855"/>
+      <stop offset="1" stop-color="#0a1122"/>
+    </radialGradient>
+    <pattern id="grid" width="96" height="56" patternUnits="userSpaceOnUse">
+      <path d="M0 0 96 56M96 0 0 56" stroke="#92c6f9" stroke-opacity=".13" fill="none"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".32"/>
+      <stop offset=".75" stop-color="white"/>
+    </linearGradient>
+    <mask id="right">
+      <rect width="1200" height="300" fill="url(#fade)"/>
+    </mask>
+    <g id="cube" stroke-linejoin="round" stroke-width="1.5">
+      <path d="M0-56 48-28 0 0-48-28Z" fill="currentColor"/>
+      <path d="M-48-28 0 0V56L-48 28Z" fill="currentColor" fill-opacity=".6"/>
+      <path d="M48-28 0 0V56L48 28Z" fill="currentColor" fill-opacity=".24"/>
+    </g>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#sky)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#grid)" mask="url(#right)"/>
+  <g fill="none" stroke="#76ddff" stroke-width="2" stroke-dasharray="5 7">
+    <path d="M576 224 720 140 816 196M960 168 1104 84 1200 140M720 28 912 140 1104 252"/>
+  </g>
+  <g fill="#93f7de">
+    <circle cx="576" cy="224" r="4"/>
+    <circle cx="720" cy="28" r="4"/>
+    <circle cx="1104" cy="252" r="4"/>
+  </g>
+  <g color="#6598ff" stroke="#96bfff">
+    <use href="#cube" x="864" y="196"/>
+    <use href="#cube" x="960" y="196"/>
+    <use href="#cube" transform="translate(720 140) scale(.36)"/>
+  </g>
+  <g color="#79f5d2" stroke="#a2ffe8">
+    <use href="#cube" x="912" y="98"/>
+    <use href="#cube" transform="translate(1104 84) scale(.52)"/>
+  </g>
+  <text x="74" y="158" font-family="Arial,Helvetica,sans-serif" font-size="96" font-weight="700" letter-spacing="-4" fill="#f4f8ff">Hoai Phuc</text>
+  <text x="80" y="220" font-family="Consolas,monospace" font-size="34" fill="#86f6d8">@hphuc-04</text>
+</svg>
