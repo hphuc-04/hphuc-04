@@ -30,13 +30,14 @@ Tessar gives developers a TypeScript runtime for building command-line agents an
 **Built with** TypeScript, Node.js, and Zod. Supports libSQL, PostgreSQL, and MongoDB.<br>
 [Developer guide](https://github.com/tessar-ai/tessar/blob/main/examples/guide/README.md) · [SDK packages](https://github.com/tessar-ai/tessar/tree/main/packages) · [Plugins](https://github.com/tessar-ai/tessar/tree/main/plugins)
 
-### [SupplyCoreERP](https://github.com/hphuc-04/SupplyCoreERP) · Pharmaceutical supply chain management
+### [SupplyCoreERP](https://github.com/hphuc-04/SupplyCoreERP) · Pharmaceutical ERP with a built-in AI assistant
 
-SupplyCoreERP connects purchasing, warehouse, and sales teams in one application. Teams can follow medicines from supplier orders to warehouse batches, customer sales, and recalls.
+SupplyCoreERP brings purchasing, warehouse operations, and sales into one application. Staff can ask the built-in AI assistant questions like “Which warehouses are running low on this medicine?” and use the results to plan purchases.
 
 - **Procurement** · Manage suppliers, purchase requisitions, orders, and returns alongside a medicine catalog with active ingredients, dosage forms, and manufacturers.
 - **Inventory and sales** · Track stock balances and movements across warehouses, manage product batches, and process sales orders and recalls.
-- **Purchase planning** · A TypeScript MCP server lets an AI assistant prepare monthly purchase plans using sales history, available stock, incoming orders, and supplier lead times.
+- **AI assistant** · The chat interface connects to ERP data through a TypeScript MCP server. It compares stock across warehouses, asks for missing details, and lets users approve or reject proposed tool calls.
+- **Purchase planning** · The assistant can generate monthly purchase plans from sales history, available stock, incoming orders, and supplier lead times.
 
 **Built with** C#, ASP.NET Core, ABP Framework, Angular, PostgreSQL, and Docker.<br>
-[Backend architecture](https://github.com/hphuc-04/SupplyCoreERP/blob/main/src/README.md) · [Frontend guide](https://github.com/hphuc-04/SupplyCoreERP/blob/main/angular/README.md) · [MCP tools](https://github.com/hphuc-04/SupplyCoreERP/tree/main/mcp-server/src/tools)
+[Backend architecture](https://github.com/hphuc-04/SupplyCoreERP/blob/main/src/README.md) · [AI assistant](https://github.com/hphuc-04/SupplyCoreERP/blob/main/src/SupplyCoreERP.Application/Agent/AgentAppService.cs) · [MCP tools](https://github.com/hphuc-04/SupplyCoreERP/tree/main/mcp-server/src/tools)
