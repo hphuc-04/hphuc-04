@@ -17,7 +17,7 @@ Cube helps developers explore an unfamiliar codebase, make changes, run tests, a
 - **Session memory** · Resume or branch conversations, compact long histories, and retrieve project knowledge across sessions.
 
 **Built with** TypeScript, Node.js, Mastra, and SQLite.<br>
-[Watch the demo](https://github.com/cube-harness/cube/blob/main/docs/assets/cube.gif) · [Documentation](https://github.com/cube-harness/cube/blob/main/docs/index.md) · [Runtime](https://github.com/cube-harness/cube/tree/main/cube-runtime/src)
+[Watch the demo](https://github.com/cube-harness/cube/blob/main/docs/assets/cube.gif) · [Documentation](https://github.com/cube-harness/cube/blob/main/docs/index.md) · [Website](https://cube-agent.pages.dev/)
 
 ### [Tessar](https://github.com/tessar-ai/tessar) · Framework and SDK for AI agents
 
