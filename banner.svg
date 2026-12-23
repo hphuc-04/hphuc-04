@@ -1,45 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-  <title>Hoai Phuc · @hphuc-04</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288">
+  <title>PhamHoaiPhuc · Software Engineer</title>
   <defs>
-    <radialGradient id="sky" cx="78%" cy="50%" r="73%">
-      <stop stop-color="#133855"/>
-      <stop offset="1" stop-color="#0a1122"/>
+    <radialGradient id="ink" cx="83%" cy="48%" r="73%">
+      <stop stop-color="#172f53"/>
+      <stop offset="1" stop-color="#090f1d"/>
     </radialGradient>
-    <pattern id="grid" width="96" height="56" patternUnits="userSpaceOnUse">
-      <path d="M0 0 96 56M96 0 0 56" stroke="#92c6f9" stroke-opacity=".13" fill="none"/>
-    </pattern>
-    <linearGradient id="fade">
-      <stop offset=".32"/>
-      <stop offset=".75" stop-color="white"/>
+    <linearGradient id="silk" gradientUnits="userSpaceOnUse" x1="681" y1="240" x2="1178" y2="20">
+      <stop stop-color="#586ce3" stop-opacity=".05"/>
+      <stop offset=".32" stop-color="#8294ff"/>
+      <stop offset=".57" stop-color="#3b93ff"/>
+      <stop offset=".78" stop-color="#78e8ff"/>
+      <stop offset="1" stop-color="#b8edff" stop-opacity=".38"/>
     </linearGradient>
-    <mask id="right">
-      <rect width="1200" height="300" fill="url(#fade)"/>
-    </mask>
-    <g id="cube" stroke-linejoin="round" stroke-width="1.5">
-      <path d="M0-56 48-28 0 0-48-28Z" fill="currentColor"/>
-      <path d="M-48-28 0 0V56L-48 28Z" fill="currentColor" fill-opacity=".6"/>
-      <path d="M48-28 0 0V56L48 28Z" fill="currentColor" fill-opacity=".24"/>
-    </g>
+    <clipPath id="frame"><rect width="1200" height="288" rx="18"/></clipPath>
   </defs>
-  <rect width="1200" height="300" rx="20" fill="url(#sky)"/>
-  <rect width="1200" height="300" rx="20" fill="url(#grid)" mask="url(#right)"/>
-  <g fill="none" stroke="#76ddff" stroke-width="2" stroke-dasharray="5 7">
-    <path d="M576 224 720 140 816 196M960 168 1104 84 1200 140M720 28 912 140 1104 252"/>
+  <rect width="1200" height="288" rx="18" fill="url(#ink)"/>
+  <g clip-path="url(#frame)" fill="none" stroke="url(#silk)" stroke-width="1.6">
+    <path d="M603 330 C758 308 795 -268 1030 155 S1204 40 1330 -90"/>
+    <path d="M606 330 C759 298 800 -248 1030 156 S1203 31 1330 -82"/>
+    <path d="M609 330 C761 289 806 -229 1030 158 S1202 23 1330 -73"/>
+    <path d="M613 330 C762 279 811 -209 1030 159 S1201 14 1330 -65"/>
+    <path d="M616 330 C763 270 816 -189 1030 160 S1200 6 1330 -57"/>
+    <path d="M619 330 C765 260 822 -170 1030 161 S1199 -3 1330 -49"/>
+    <path d="M622 330 C766 251 827 -150 1030 163 S1198 -11 1330 -40"/>
+    <path d="M625 330 C767 241 833 -131 1030 164 S1198 -20 1330 -32"/>
+    <path d="M628 330 C769 232 838 -111 1030 165 S1197 -28 1330 -24"/>
+    <path d="M632 330 C770 222 843 -91 1030 166 S1196 -37 1330 -15"/>
+    <path d="M635 330 C771 213 849 -72 1030 168 S1195 -45 1330 -7"/>
+    <path d="M638 330 C773 203 854 -52 1030 169 S1194 -54 1330 1"/>
+    <path d="M641 330 C774 194 859 -32 1030 170 S1193 -62 1330 10"/>
+    <path d="M644 330 C775 184 865 -13 1030 171 S1192 -71 1330 18"/>
+    <path d="M647 330 C777 175 870 7 1030 173 S1191 -80 1330 26"/>
+    <path d="M651 330 C778 165 875 27 1030 174 S1190 -88 1330 34"/>
+    <path d="M654 330 C779 156 881 46 1030 175 S1189 -97 1330 43"/>
+    <path d="M657 330 C781 146 886 66 1030 177 S1188 -105 1330 51"/>
+    <path d="M660 330 C782 137 892 85 1030 178 S1187 -114 1330 59"/>
+    <path d="M663 330 C783 127 897 105 1030 179 S1186 -122 1330 68"/>
+    <path d="M666 330 C785 118 902 125 1030 180 S1185 -131 1330 76"/>
+    <path d="M670 330 C786 108 908 144 1030 182 S1185 -139 1330 84"/>
+    <path d="M673 330 C788 99 913 164 1030 183 S1184 -148 1330 92"/>
+    <path d="M676 330 C789 89 918 184 1030 184 S1183 -156 1330 101"/>
+    <path d="M679 330 C790 80 924 203 1030 185 S1182 -165 1330 109"/>
+    <path d="M682 330 C792 70 929 223 1030 187 S1181 -173 1330 117"/>
+    <path d="M685 330 C793 61 935 242 1030 188 S1180 -182 1330 126"/>
+    <path d="M689 330 C794 51 940 262 1030 189 S1179 -190 1330 134"/>
+    <path d="M692 330 C796 42 945 282 1030 191 S1178 -199 1330 142"/>
+    <path d="M695 330 C797 32 951 301 1030 192 S1177 -208 1330 150"/>
+    <path d="M698 330 C798 23 956 321 1030 193 S1176 -216 1330 159"/>
+    <path d="M701 330 C800 13 961 341 1030 194 S1175 -225 1330 167"/>
+    <path d="M704 330 C801 4 967 360 1030 196 S1174 -233 1330 175"/>
+    <path d="M708 330 C802 -6 972 380 1030 197 S1173 -242 1330 184"/>
+    <path d="M711 330 C804 -15 977 400 1030 198 S1172 -250 1330 192"/>
+    <path d="M714 330 C805 -25 983 419 1030 199 S1172 -259 1330 200"/>
+    <path d="M717 330 C806 -34 988 439 1030 201 S1171 -267 1330 209"/>
+    <path d="M720 330 C808 -44 994 458 1030 202 S1170 -276 1330 217"/>
+    <path d="M723 330 C809 -53 999 478 1030 203 S1169 -284 1330 225"/>
+    <path d="M727 330 C810 -63 1004 498 1030 204 S1168 -293 1330 233"/>
+    <path d="M730 330 C812 -72 1010 517 1030 206 S1167 -301 1330 242"/>
+    <path d="M733 330 C813 -82 1015 537 1030 207 S1166 -310 1330 250"/>
   </g>
-  <g fill="#93f7de">
-    <circle cx="576" cy="224" r="4"/>
-    <circle cx="720" cy="28" r="4"/>
-    <circle cx="1104" cy="252" r="4"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="146" font-size="90" font-weight="700" letter-spacing="-3.8" fill="#f8fbff">PhamHoaiPhuc</text>
+    <text x="66" y="214" font-size="43" font-weight="400" letter-spacing=".5" fill="#acdfff">Software Engineer</text>
   </g>
-  <g color="#6598ff" stroke="#96bfff">
-    <use href="#cube" x="864" y="196"/>
-    <use href="#cube" x="960" y="196"/>
-    <use href="#cube" transform="translate(720 140) scale(.36)"/>
-  </g>
-  <g color="#79f5d2" stroke="#a2ffe8">
-    <use href="#cube" x="912" y="98"/>
-    <use href="#cube" transform="translate(1104 84) scale(.52)"/>
-  </g>
-  <text x="74" y="158" font-family="Arial,Helvetica,sans-serif" font-size="96" font-weight="700" letter-spacing="-4" fill="#f4f8ff">Hoai Phuc</text>
-  <text x="80" y="220" font-family="Consolas,monospace" font-size="34" fill="#86f6d8">@hphuc-04</text>
 </svg>
