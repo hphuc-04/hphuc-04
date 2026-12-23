@@ -2,8 +2,10 @@
 
 I'm **Pham Hoai Phuc**. I build AI tools for developers and full-stack software for businesses. I'm open to **Software Engineer** and **Applied AI Engineer** roles.
 
-**Core stack** · TypeScript, Node.js, C#, ASP.NET Core, Angular, PostgreSQL<br>
-**Certification** · AWS Certified Solutions Architect – Associate<br>
+**Program language** · TypeScript, C#, Python<br>
+**Framework** · Nest.js, Next.js, ASP.NET Core, Angular, LangChain, StrandsAgent<br>
+**Database** · PostgreSQL, MySQL, MongoDB<br>
+**Certification** · AWS Certified Solutions Architect – Associate (SAA-CO3)<br>
 **Email** · [phuc.ph24012004@gmail.com](mailto:phuc.ph24012004@gmail.com)
 
 ## Selected projects
